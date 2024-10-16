@@ -4,7 +4,7 @@ This is a public document intended to organize information and links to issues a
 
 ## Proposed Usage
 
-See (watch) the "Issues" system for free-form discussions about the organization and content of the ppi-reviews repo.  Click the third icon down on the left to get into the "Issues" system.  This is the place to establish conventions, best practices, (re)organizations, etc.
+See (watch) the "Issues" system for free-form discussions about the organization and content of the ppi-reviews repo.
 
 The initial issues will be discussions on how best to use this repository.
 
