@@ -8,6 +8,13 @@ See (watch) the "Discussions" system for free-form discussions about the organiz
 
 The [initial discussion](https://github.com/NASA-PDS/ppi-reviews/discussions/4) is on how best to use this repository.
 
+The following sections of this document are tentative.  All of this can be modified, although make suggestions in associated discussions first.
+
+## Guidelines
+
+1. "Discussions" should be used for broad topics.
+2. "Issues" should be used for tasks that can be assigned.
+
 ## Bundles Organized by Mission
 
 ### [CASSINI-HYUGENS](cassini-hyugens-bundles)
