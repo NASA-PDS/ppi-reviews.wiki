@@ -4,9 +4,9 @@ This is a public document intended to organize information and links to issues a
 
 ## Proposed Usage
 
-See (watch) the "Issues" system for free-form discussions about the organization and content of the ppi-reviews repo.
+See (watch) the "Discussions" system for free-form discussions about the organization and content of the ppi-reviews repo.
 
-The initial issues will be discussions on how best to use this repository.
+The [initial discussion](https://github.com/NASA-PDS/ppi-reviews/discussions/4) is on how best to use this repository.
 
 ## Bundles Organized by Mission
 
