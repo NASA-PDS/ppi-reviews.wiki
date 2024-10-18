@@ -13,7 +13,7 @@ The following sections of this document are tentative.  All of this can be modif
 ## Guidelines
 
 1. "Discussions" should be used for broad topics.
-2. "Issues" should be used for tasks that can be assigned.
+2. "Issues" should be used for tasks that can be assigned, such as liens.
 
 ## Bundles Organized by Mission
 
