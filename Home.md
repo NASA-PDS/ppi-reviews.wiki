@@ -6,7 +6,7 @@ This is a public document intended to organize information and links to issues a
 
 See (watch) the "Discussions" system (link at top of page) for free-form discussions about the organization and content of the ppi-reviews repo.
 
-The initial discussion is on [how best to use this repository](../../discussions/4).
+The initial discussion is on [how best to use this repository](../discussions/4).
 
 The following sections of this document are tentative.  All of this can be modified, although make suggestions in associated discussions first.
 
